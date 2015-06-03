@@ -1,0 +1,1 @@
+- GinFormTuple()がginvacuum.cからginentry.cに移動
