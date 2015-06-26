@@ -2,5 +2,5 @@
 - Backward compatibility.
 - can not parse property for synchronous_standby_names = '1(a,2(b,c),d,3(e,f,g))'.
 - more test
--- cascade replication, failover.
+-- cascade replication, failover, replication slot.
 - 
