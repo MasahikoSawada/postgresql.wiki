@@ -12,3 +12,4 @@
 * Register newly nbtree2 access method to system catalog.
 * Insertion test.
 * Update test.
+* Benchmark test.
