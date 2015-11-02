@@ -1,15 +1,21 @@
-* ~~Create nbtree2 directory.~~
-* ~~Update Makefile.~~
-* Add itemIdWithAbbrKey structure, PageHeaderDataWithAbbrKey and related macro.
-* Modify functions is necessary.
-    * nbt2search.c
-    * nbt2insert.c
-    * nbt2util.c
-    * nbtree2.c
-    * nbt2page.c
-    * nbt2sort.c
-    * nbt2compare.c
-* Register newly nbtree2 access method to system catalog.
-* Insertion test.
-* Update test.
-* Benchmark test.
+```
+create table hoge (col int);
+create index hoge_idx on hoge using btree2 (col);
+```
+
+* 一番初めのページがSplitするタイミングは408個目のデータを入れた時。
+```
+最初のsplit後。
+=# select blkno, count, sum(count) from bt2_page_counts('hoge_bt2') group by grouping sets((blkno), (count),());
+ blkno | count | sum 
+-------+-------+-----
+     1 |       | 367
+     2 |       |  42
+     3 |       |   2
+       |       | 411
+       |     2 |   2
+       |    42 |  42
+       |   367 | 367
+(7 rows)
+
+```
