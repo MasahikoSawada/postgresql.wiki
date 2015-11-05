@@ -17,3 +17,8 @@ create index hoge_idx on hoge using btree2 (col);
        |   255 | 255
        |   256 | 256
 ```
+
+* 初めてROOTがSplitするタイミングは186458を入れる時。
+```
+=# insert into hoge select generate_series(1, 186457)
+```
