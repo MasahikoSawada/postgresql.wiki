@@ -1,26 +1,6 @@
 Welcome to the postgresql wiki!
 
-JSON
-======
-
-```:
-SELECT '{ "key1":1, "key2":2 }'::jsonb || '{"key3":3}'::jsonb;
-SELECT '{ "key1":1, "key2":2 }'::jsonb || '{"沖縄":"シーサー"}'::jsonb;
-SELECT '{ "key1":1, "key2":2 }'::jsonb - 'key1';
-SELECT '{ "key1" : { "沖縄" : "シーサー" }, "key2" : 2 }'::jsonb #- '{key1, "沖縄"}';
-SELECT '[ "沖縄", "おきわな", "okinawa", "おきなわ" ]'::jsonb - 1;
-select jsonb_set('{ "key1" : 1, "key2" : 2 }'::jsonb,
-                                     '{"key1"}',
-                                     '"シーサー"');
-select jsonb_set('{ "key1" : 1, "key2" : 2 }'::jsonb,
-                                     '{"沖縄"}',
-                                     '"シーサー"');
-select jsonb_set('{ "沖縄" : { "ボクシング" : ["具志堅洋行","上原康恒","渡嘉敷勝男","友利正","浜田剛史","平仲明信","名城信男"] } , "key2" : 2 }'::jsonb,
-                                      '{"沖縄", "ボクシング", 0}',
-                                      '"具志堅用高"');
-SELECT jsonb_set('{ "沖縄" : { "ボクシング" : ["具志堅用高","上原康恒","渡嘉敷勝男","友利正","浜田剛史","平仲明信","名城信男"] } , "key2" : 2 }'::jsonb,
-                                      '{"沖縄", "ボクシング"}',
-                                      '"歴代世界チャンピオン"');
-SELECT jsonb_pretty('{ "ボクシング" : { "沖縄" : { "防衛回数" : [13, 1, 5, 0, 1, 0, 1] ,  "世界チャンピオン" :  ["具志堅洋行","上原康恒","渡嘉敷勝男","友利正","浜
-田剛史","平仲明信","名城信男"] }}}');
-```
+- Incremental backup based on tracing modified WAL like pg_rewind
+- Improve btree index scan using abbreviated key
+- REINDEX CONCURRENTLY
+- 
