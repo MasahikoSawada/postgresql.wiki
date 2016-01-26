@@ -4,3 +4,4 @@ Welcome to the postgresql wiki!
 - Improve btree index scan using abbreviated key
 - REINDEX CONCURRENTLY
 - Full inverted text search
+- Enhance something regarding VACUUM
