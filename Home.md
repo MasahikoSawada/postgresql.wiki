@@ -5,3 +5,4 @@ Welcome to the postgresql wiki!
 - REINDEX CONCURRENTLY
 - Full inverted text search
 - Enhance something regarding VACUUM
+- Set all-visible to all pages after VACUUM FULL or CLUSTER
