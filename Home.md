@@ -7,3 +7,4 @@ Welcome to the postgresql wiki!
 - Enhance something regarding VACUUM
 - Set all-visible to all pages after VACUUM FULL or CLUSTER
 - Frozen Table (Read-only table)
+- Propose pg_visibilitymap
