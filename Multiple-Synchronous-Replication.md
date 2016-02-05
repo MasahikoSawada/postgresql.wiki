@@ -1,13 +1,13 @@
 Replication Type
 ==================
 
-# priority
+## priority
 The each standbys has priority according to definition order, starting from left.
 If we want to set the set of standbys as a priority group, we can set by surrounding with '[' and ']'.
 The master server waits for "N" standbys having higher priority.
 priority 1 is highest priority.
 
-# quorum
+## quorum
 The each standbys always has same priority 1, which means every standbys are equal priority.
 If we want to set the set of standbys as a quorum group, we can set by surrounding with '(' and ')'.
 The master server waits for "N" standbys from quorum group.
@@ -15,15 +15,15 @@ The master server waits for "N" standbys from quorum group.
 Syntax
 =======
 
-# N(node1, node2, ...):group1
+## N(node1, node2, ...):group1
 The comma separated node list surrounded by '( ... )' represents the standby will be handled as a quorum group.
 N means that the number of nodes/group to wait for in this group. Using ":" immediately after set of node name, we name the group name to it.
 
-# N[node1, node2, ...]:group1
+## N[node1, node2, ...]:group1
 The comma separated node list surrounded by '[ ... ]' represents the standby will be handled as a priority group.
 N means that the number of nodes/group to wait for in this group. Using ":" immediately after set of node name, we name the group name to it.
 
-# Example
+## Example
 If we configure
 
  `'2[local1, 1(london1, london2):london, [tokyo1, tokyo2]:tokyo]'`. 
