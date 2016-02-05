@@ -1,3 +1,12 @@
+Aiming to 9.6
+===============
+
+## Features we need to implement
+- New configuration file for this feature (or new GUC is in postgresql.conf)
+- Parsing configuration file.
+- Only 1-level configuration with 'priority' method and its logic. (Maybe also 1-level 'quorum' method)
+- New system catalog.
+
 Replication Type
 ==================
 
