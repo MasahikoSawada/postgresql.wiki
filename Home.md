@@ -11,6 +11,9 @@
 - COPY FREEZE and PD_ALL_VISIBLE
   - https://www.postgresql.org/message-id/flat/CAMkU%3D1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ%40mail.gmail.com#CAMkU=1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ@mail.gmail.com
   - Also set visibility map both bits.
+- Read Only Table
+  - IOW, completely frozen table which never require VACUUM.
+  - **Implemented**
 - Allow VACUUM FULL and CLUSTER to update the visibility map
   - https://www.postgresql.org/message-id/20130112191404.255800@gmx.com
 - Improve setting of visibility map bits for read-only and insert-only workloads
