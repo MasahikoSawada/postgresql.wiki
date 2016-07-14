@@ -1,16 +1,17 @@
 # Plan
 ## 10.0
 - Block-level parallel VACUUM
-  - **Implemented as a branch**
+  - Implemented in **parallel-vacuum branch**
 - Improve multiple synchronous replication with quorum commit
-  - **Implemented as a branch**
+  - Implemented in **quorum_commit branch**
 - Optimise VACUUM logic
   - Reduce the number of checking visibility map bits while vacuum.
-    - **Have a patch**
+    - **Already posted to hackers**
   - Avoid index cleanup vacuum when nothing changed (all pages are skipped). 
 - COPY FREEZE and PD_ALL_VISIBLE
   - https://www.postgresql.org/message-id/flat/CAMkU%3D1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ%40mail.gmail.com#CAMkU=1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ@mail.gmail.com
   - Also set visibility map both bits.
+  - Implemented in **copy_freeze_and_vm branch** with update.
 - Read Only Table
   - IOW, completely frozen table which never require VACUUM.
   - **Implemented as a branch**
