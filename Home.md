@@ -14,7 +14,7 @@
   - Implemented in **copy_freeze_and_vm branch** with update.
 - Read Only Table
   - IOW, completely frozen table which never require VACUUM.
-  - **Implemented as a branch**
+  - Implemented in **read_only_table branch**
 - Allow VACUUM FULL and CLUSTER to update the visibility map
   - https://www.postgresql.org/message-id/20130112191404.255800@gmx.com
 - Improve setting of visibility map bits for read-only and insert-only workloads
