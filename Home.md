@@ -23,6 +23,8 @@
   - https://www.postgresql.org/message-id/24785.1325888715@sss.pgh.pa.us
 - Consider a more compact data representation for dead tuple locations within VACUUM
   - https://www.postgresql.org/message-id/4646E544.7020706@enterprisedb.com
+  - Implemented in **vacuum_bit_map branch**
+  - Currently using hash map and bit map.
 - Consider having single-page pruning update the visibility map
   - https://www.postgresql.org/message-id/flat/2e78013d0812080456s2158fc9ex30f90250a3eadd5c%40mail.gmail.com#2e78013d0812080456s2158fc9ex30f90250a3eadd5c@mail.gmail.com
 
