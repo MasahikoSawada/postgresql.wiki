@@ -6,6 +6,7 @@
 - **[WIP]** Optimize VACUUM logic
   - Reduce the number of checking visibility map bits while vacuum.
     - **Already posted to hackers** -> **optimize_vacuum branch**
+    - [Posted](https://www.postgresql.org/message-id/CAD21AoD1MEqz9-biWkfvErQ_S7meGqHSUoA6CfuDF93ik4SZrQ%40mail.gmail.com) to CF1
   - Avoid index cleanup vacuum when nothing changed (all pages are skipped). 
 - **[WIP]** COPY FREEZE and PD_ALL_VISIBLE
   - https://www.postgresql.org/message-id/flat/CAMkU%3D1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ%40mail.gmail.com#CAMkU=1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ@mail.gmail.com
@@ -30,7 +31,7 @@
 ### Replication
 - **[WIP]** Improve multiple synchronous replication with quorum commit
   - Implemented in **quorum_commit branch**
-  - Posted to -hackers. <https://www.postgresql.org/message-id/CAD21AoAACi9NeC_ecm%2BVahm%2BMMA6nYh%3DKqs3KB3np%2BMBOS_gZg%40mail.gmail.com>
+  - [Posted](https://www.postgresql.org/message-id/CAD21AoAACi9NeC_ecm%2BVahm%2BMMA6nYh%3DKqs3KB3np%2BMBOS_gZg%40mail.gmail.com) to CF1
 
 ## Future
 - Incremental backup based on tracing modified WAL like pg_rewind
