@@ -9,16 +9,18 @@
     - [Posted](https://www.postgresql.org/message-id/CAD21AoD1MEqz9-biWkfvErQ_S7meGqHSUoA6CfuDF93ik4SZrQ%40mail.gmail.com) to CF1
   - Avoid index cleanup vacuum when nothing changed (all pages are skipped). 
 - **[WIP]** COPY FREEZE and PD_ALL_VISIBLE
-  - https://www.postgresql.org/message-id/flat/CAMkU%3D1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ%40mail.gmail.com#CAMkU=1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ@mail.gmail.com
+  - [Discussion](https://www.postgresql.org/message-id/flat/CAMkU%3D1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ%40mail.gmail.com#CAMkU=1w3osJJ2FneELhhNRLxfZitDgp9FPHee08NT2FQFmz_pQ@mail.gmail.com)
   - Also set visibility map both bits.
   - Implemented in **copy_freeze_and_vm branch** with update.
 - **[WIP]** Read Only Table
   - IOW, completely frozen table which never require VACUUM.
   - Implemented in **read_only_table branch**
+  - Maybe post to CF2.
 - **[WIP]** Consider a more compact data representation for dead tuple locations within VACUUM
   - https://www.postgresql.org/message-id/4646E544.7020706@enterprisedb.com
   - Implemented in **vacuum_bit_map branch**
   - Currently using hash map and bit map.
+  - Maybe post to CF2.
 - Allow VACUUM FULL and CLUSTER to update the visibility map
   - https://www.postgresql.org/message-id/20130112191404.255800@gmx.com
 - Improve setting of visibility map bits for read-only and insert-only workloads
