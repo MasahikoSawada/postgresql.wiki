@@ -36,7 +36,7 @@
   - [Posted](https://www.postgresql.org/message-id/CAD21AoAACi9NeC_ecm%2BVahm%2BMMA6nYh%3DKqs3KB3np%2BMBOS_gZg%40mail.gmail.com) to CF1
 
 ### FDW
-- 2PC for FDW
+- **[WIP]** 2PC for FDW
   - Implemented partially in *support_fdw_xact branch*.
 
 ## Future
