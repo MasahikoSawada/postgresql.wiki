@@ -37,7 +37,7 @@
 
 ### FDW
 - **[WIP]** 2PC for FDW
-  - Implemented partially in *support_fdw_xact branch*.
+  - Implemented partially in *support_fdw_xact and 2pc_support_for_pgfdw branch*.
 
 ## Future
 - Incremental backup based on tracing modified WAL like pg_rewind
