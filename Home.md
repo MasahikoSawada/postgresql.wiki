@@ -35,6 +35,10 @@
   - Implemented in **quorum_commit branch**
   - [Posted](https://www.postgresql.org/message-id/CAD21AoAACi9NeC_ecm%2BVahm%2BMMA6nYh%3DKqs3KB3np%2BMBOS_gZg%40mail.gmail.com) to CF1
 
+### FDW
+- 2PC for FDW
+  - Implemented partially in *support_fdw_xact branch*.
+
 ## Future
 - Incremental backup based on tracing modified WAL like pg_rewind
 - Improve btree index scan using abbreviated key
