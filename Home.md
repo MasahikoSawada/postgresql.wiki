@@ -1,10 +1,10 @@
 # Plan
 ## 10.0
 ### VACUUM
-- **[WIP]** Block-level parallel VACUUM
+- **[Proposed]** Block-level parallel VACUUM
   - Implemented in **parallel-vacuum branch**
-  - [Posted](https://www.postgresql.org/message-id/CAD21AoD1xAqp4zK-Vi1cuY3feq2oO8HcpJiz32UDUfe0BE31Xw%40mail.gmail.com)
-- **[WIP]** Optimize VACUUM logic
+  - [Posted](https://www.postgresql.org/message-id/CAD21AoD1xAqp4zK-Vi1cuY3feq2oO8HcpJiz32UDUfe0BE31Xw%40mail.gmail.com) to CF1.
+- **[Proposed]** Optimize VACUUM logic
   - Reduce the number of checking visibility map bits while vacuum.
     - **Already posted to hackers** -> **optimize_vacuum branch**
     - [Posted](https://www.postgresql.org/message-id/CAD21AoD1MEqz9-biWkfvErQ_S7meGqHSUoA6CfuDF93ik4SZrQ%40mail.gmail.com) to CF1
@@ -32,7 +32,7 @@
   - https://www.postgresql.org/message-id/flat/2e78013d0812080456s2158fc9ex30f90250a3eadd5c%40mail.gmail.com#2e78013d0812080456s2158fc9ex30f90250a3eadd5c@mail.gmail.com
 
 ### Replication
-- **[WIP]** Improve multiple synchronous replication with quorum commit
+- **[Proposed]** Improve multiple synchronous replication with quorum commit
   - Implemented in **quorum_commit branch**
   - [Posted](https://www.postgresql.org/message-id/CAD21AoAACi9NeC_ecm%2BVahm%2BMMA6nYh%3DKqs3KB3np%2BMBOS_gZg%40mail.gmail.com) to CF1
 
