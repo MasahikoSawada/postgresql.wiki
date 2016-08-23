@@ -3,6 +3,7 @@
 ### VACUUM
 - **[WIP]** Block-level parallel VACUUM
   - Implemented in **parallel-vacuum branch**
+  - [Posted](https://www.postgresql.org/message-id/CAD21AoD1xAqp4zK-Vi1cuY3feq2oO8HcpJiz32UDUfe0BE31Xw%40mail.gmail.com)
 - **[WIP]** Optimize VACUUM logic
   - Reduce the number of checking visibility map bits while vacuum.
     - **Already posted to hackers** -> **optimize_vacuum branch**
@@ -37,7 +38,7 @@
 
 ### FDW
 - **[WIP]** 2PC for FDW
-  - Implemented partially in *support_fdw_xact and 2pc_support_for_pgfdw branch*.
+  - Implemented partially in **support_fdw_xact and 2pc_support_for_pgfdw branch**.
 
 ## Future
 - Incremental backup based on tracing modified WAL like pg_rewind
