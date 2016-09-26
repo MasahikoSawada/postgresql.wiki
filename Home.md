@@ -22,6 +22,8 @@
   - Implemented in **vacuum_bit_map branch**
   - Currently using hash map and bit map.
   - Maybe post to CF2.
+- **[WIP]** Verbose information of skipped frozen pages for manual vacuum.
+  - Implemented patch.
 - Allow VACUUM FULL and CLUSTER to update the visibility map
   - https://www.postgresql.org/message-id/20130112191404.255800@gmx.com
 - Improve setting of visibility map bits for read-only and insert-only workloads
